@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "I3",
+ "attempt": 2,
+ "right": true,
+ "detail": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "finish": "end_turn",
+ "text": "Below grey skies we shiver\nCool drops number over 100\nDim light filters through fog\nFresh winds blow from north\nGloom covers every wet hill\nHere the storm grows fierce\nLoud thunder booms 4 times\nMust this deluge ever stop?",
+ "usage": {
+  "prompt_tokens": 497,
+  "completion_tokens": 6838
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 107.4,
+ "when": "2026-12-28"
+}

@@ -1,0 +1,42 @@
+{
+ "model": "qwen4",
+ "task": "H1",
+ "attempt": 1,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "Nine months. Signe worked fourteen months, which is five months longer than her father, so Henrik Aas worked 14 - 5 = 9 months.",
+   "q2": "The text does not say. It only tells us the rebuild ran eleven weeks late — that is the size of the delay, not the total length of the rebuild, and no planned or actual duration is given."
+  }
+ },
+ "finish": "stop",
+ "text": "{\"q1\": \"Nine months. Signe worked fourteen months, which is five months longer than her father, so Henrik Aas worked 14 - 5 = 9 months.\", \"q2\": \"The text does not say. It only tells us the rebuild ran eleven weeks late — that is the size of the delay, not the total length of the rebuild, and no planned or actual duration is given.\"}",
+ "thinking": "Q1: Signe worked 14 months, five months longer than her father. So Henrik worked 14 - 5 = 9 months.\n\nQ2: The rebuild ran eleven weeks late — but we don't know the original planned duration. So the text does not say how many weeks the rebuild took. Answer: cannot be determined.\n\nThe question asks \"How many weeks did the rebuild of the museum take?\" — the text only says it ran eleven weeks late, which is a delay, not a duration. So answer: not stated.\n\nJSON format.",
+ "usage": {
+  "completion_tokens": 207,
+  "prompt_tokens": 340,
+  "total_tokens": 547,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "timings": {
+  "cache_n": 0,
+  "prompt_n": 340,
+  "prompt_ms": 304.501,
+  "prompt_per_token_ms": 0.8955911764705882,
+  "prompt_per_second": 1116.5808979280857,
+  "predicted_n": 207,
+  "predicted_ms": 2509.591,
+  "predicted_per_token_ms": 12.18248058252427,
+  "predicted_per_second": 82.08508876546018
+ },
+ "seconds": 2.8,
+ "card_before": 359,
+ "card_peak": 11782,
+ "when": "2026-12-29"
+}

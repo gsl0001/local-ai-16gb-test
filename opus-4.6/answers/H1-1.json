@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "H1",
+ "attempt": 1,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "9 months (Signe worked fourteen months, five months longer than her father, so Henrik worked 14 − 5 = 9 months)",
+   "q2": "The text does not state the total duration of the rebuild; it only states that the rebuild ran eleven weeks late."
+  }
+ },
+ "finish": "end_turn",
+ "text": "```json\n{\"q1\": \"9 months (Signe worked fourteen months, five months longer than her father, so Henrik worked 14 − 5 = 9 months)\", \"q2\": \"The text does not state the total duration of the rebuild; it only states that the rebuild ran eleven weeks late.\"}\n```",
+ "usage": {
+  "prompt_tokens": 647,
+  "completion_tokens": 1208
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 25.9,
+ "when": "2026-12-28"
+}

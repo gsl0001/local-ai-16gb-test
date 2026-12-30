@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "I1",
+ "attempt": 1,
+ "right": true,
+ "detail": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "finish": "end_turn",
+ "text": "She tends the old tower that sits high up on a cliff. The light shines out each night so that ships can pass by. Or does she ever feel alone when the dark waves crash below? Rain or shine she keeps the light on for all who pass. Many years now she has known no other place to call home.",
+ "usage": {
+  "prompt_tokens": 473,
+  "completion_tokens": 4264
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 65.1,
+ "when": "2026-12-28"
+}

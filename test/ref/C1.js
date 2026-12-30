@@ -1,0 +1,1 @@
+function freeSlots(busy,a,b,m){const s=busy.map(x=>[...x]).sort((x,y)=>x[0]-y[0]);const r=[];let c=a;for(const [p,q] of s){const e=Math.min(p,b);if(e>c&&e-c>=m)r.push([c,e]);c=Math.max(c,q)}if(b>c&&b-c>=m)r.push([c,b]);return r}

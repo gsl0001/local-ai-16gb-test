@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "I5",
+ "attempt": 2,
+ "right": true,
+ "detail": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "finish": "end_turn",
+ "text": "I am writing regarding my desk order, for which I paid £240. The delivery was confirmed for 14 March, but the item has not arrived. I have also been unable to reach your team by phone.\n\nI would like the desk to be delivered by this Friday or to receive a full return of my payment.\n\nGiven this experience, I believe assembly should be included at no charge. Would you be willing to arrange this?",
+ "usage": {
+  "prompt_tokens": 567,
+  "completion_tokens": 3728
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 53.2,
+ "when": "2026-12-28"
+}

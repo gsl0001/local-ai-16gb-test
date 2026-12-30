@@ -1,0 +1,23 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "C2",
+ "attempt": 2,
+ "right": false,
+ "detail": {
+  "pass": 0,
+  "total": -1,
+  "first": "no code block"
+ },
+ "finish": "length",
+ "text": "",
+ "usage": {
+  "prompt_tokens": 565,
+  "completion_tokens": 20000
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 328.9,
+ "when": "2026-12-28"
+}

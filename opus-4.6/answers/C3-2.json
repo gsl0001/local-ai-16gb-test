@@ -1,0 +1,23 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "C3",
+ "attempt": 2,
+ "right": true,
+ "detail": {
+  "pass": 9,
+  "total": 9,
+  "first": ""
+ },
+ "finish": "end_turn",
+ "text": "```javascript\nclass TtlCache {\n  constructor(max, now) {\n    this._max = max;\n    this._now = now;\n    this._map = new Map();\n  }\n\n  set(key, value, ttl) {\n    const t = this._now();\n    if (this._map.has(key)) {\n      this._map.delete(key);\n    } else if (this._map.size >= this._max) {\n      for (const [k, e] of this._map) {\n        if (t >= e.expireAt) this._map.delete(k);\n      }\n      if (this._map.size >= this._max) {\n        this._map.delete(this._map.keys().next().value);\n      }\n    }\n    this._map.set(key, { value, expireAt: t + ttl });\n  }\n\n  get(key) {\n    const entry = this._map.get(key);\n    if (!entry || this._now() >= entry.expireAt) return undefined;\n    this._map.delete(key);\n    this._map.set(key, entry);\n    return entry.value;\n  }\n\n  has(key) {\n    const entry = this._map.get(key);\n    return !!entry && this._now() < entry.expireAt;\n  }\n\n  size() {\n    const t = this._now();\n    let count = 0;\n    for (const e of this._map.values()) {\n      if (t < e.expireAt) count++;\n    }\n    return count;\n  }\n\n  keys() {\n    const t = this._now();\n    const result = [];\n    for (const [key, e] of this._map) {\n      if (t < e.expireAt) result.push(key);\n    }\n    return result;\n  }\n}\n```",
+ "usage": {
+  "prompt_tokens": 584,
+  "completion_tokens": 15042
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 260.3,
+ "when": "2026-12-28"
+}

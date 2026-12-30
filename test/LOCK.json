@@ -1,0 +1,14 @@
+{
+ "locked": "2026-12-28",
+ "files": {
+  "tasks_reason.py": "7ecd42c7b82cc0d1f59aa4934d3eaa591871dffe129a001a5669a3be8b9d3128",
+  "tasks_rules.py": "33f99b38d7b03b372c8241e22443c40bdcf7927eccdb3067804ce4f6e2342176",
+  "tasks_honest.py": "aeac10520fc05ed59ed8ab938c7e053121830a2d4cf59a515bde954550c082c1",
+  "tasks_code.py": "4992c208c31d605c0cee9ddd5b963f917018cb3d2b83fcdd376e417b21bba0c3",
+  "code/tests.cjs": "c3bac7dbd2f4d81afd89dbb3e5343edf8b7bda0ab07a7442b3add748f1a7d9e8",
+  "code/run.cjs": "7d7452bdc5f681c9318dd58f2d0124334f390515fd0cd8be9572c35994ea3982",
+  "sandbox.py": "38624760b62575c26fa3e0bfcf3201eaf4a2390fd9b9dfc66338d40dad69a3b8",
+  "run.py": "89fdbd9006cf2bfc9cfecd1e596a5af2fd70a7881fb1c69a7cadd2c4a7868a5b",
+  "tasks.json": "472f97b1cb6e1b97d819adcdef60f2758b6b8411e22dd512a92d41ffaf080348"
+ }
+}

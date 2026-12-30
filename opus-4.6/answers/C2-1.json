@@ -1,0 +1,23 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "C2",
+ "attempt": 1,
+ "right": true,
+ "detail": {
+  "pass": 15,
+  "total": 15,
+  "first": ""
+ },
+ "finish": "end_turn",
+ "text": "```javascript\nfunction calc(text) {\n    if (typeof text !== 'string') throw new Error('Invalid input');\n\n    // --- Tokenizer ---\n    const tokens = [];\n    let pos = 0;\n\n    while (true) {\n        while (pos < text.length && text[pos] === ' ') pos++;\n        if (pos >= text.length) { tokens.push({ type: 'EOF' }); break; }\n        const ch = text[pos];\n        if (ch >= '0' && ch <= '9' || ch === '.') {\n            const start = pos;\n            let hasDot = false;\n            while (pos < text.length && (text[pos] >= '0' && text[pos] <= '9' || text[pos] === '.')) {\n                if (text[pos] === '.') {\n                    if (hasDot) throw new Error('Invalid number');\n                    hasDot = true;\n                }\n                pos++;\n            }\n            const s = text.slice(start, pos);\n            if (s === '.') throw new Error('Invalid number');\n            tokens.push({ type: 'NUM', value: parseFloat(s) });\n        } else if ('+-*/^(),'.includes(ch)) {\n            tokens.push({ type: ch });\n            pos++;\n        } else if (ch >= 'a' && ch <= 'z') {\n            const start = pos;\n            while (pos < text.length && text[pos] >= 'a' && text[pos] <= 'z') pos++;\n            const name = text.slice(start, pos);\n            if (name !== 'min' && name !== 'max') throw new Error('Unknown function: ' + name);\n            tokens.push({ type: 'FN', value: name });\n        } else {\n            throw new Error('Unexpected character');\n        }\n    }\n\n    // --- Recursive-descent parser ---\n    let ti = 0;\n    const peek = () => tokens[ti];\n    const next = () => tokens[ti++];\n    const expect = (type) => {\n        if (tokens[ti].type !== type) throw new Error('Expected ' + type);\n        return tokens[ti++];\n    };\n\n    // expression = additive\n    function expr() { return add(); }\n\n    // additive = multiplicative (('+' | '-') multiplicative)*\n    function add() {\n        let v = mul();\n        while (peek().type === '+' || peek().type === '-') {\n            const op = next().type;\n            const r = mul();\n            v = op === '+' ? v + r : v - r;\n        }\n        return v;\n    }\n\n    // multiplicative = unary (('*' | '/') unary)*\n    function mul() {\n        let v = unary();\n        while (peek().type === '*' || peek().type === '/') {\n            const op = next().type;\n            const r = unary();\n            if (op === '/' && r === 0) throw new Error('Division by zero');\n            v = op === '*' ? v * r : v / r;\n        }\n        return v;\n    }\n\n    // unary = ('+' | '-') unary | power\n    // Binds weaker than ^ but stronger than * /\n    function unary() {\n        if (peek().type === '+') { next(); return unary(); }\n        if (peek().type === '-') { next(); return -unary(); }\n        return power();\n    }\n\n    // power = atom ('^' unary)?      right-to-left via calling unary on the right\n    function power() {\n        const base = atom();\n        if (peek().type === '^') {\n            next();\n            return Math.pow(base, unary());\n        }\n        return base;\n    }\n\n    // atom = NUMBER | '(' expr ')' | func '(' expr (',' expr)* ')'\n    function atom() {\n        const t = peek();\n        if (t.type === 'NUM') { next(); return t.value; }\n        if (t.type === '(') {\n            next();\n            const v = expr();\n            expect(')');\n            return v;\n        }\n        if (t.type === 'FN') {\n            const fn = t.value;\n            next();\n            expect('(');\n            const args = [expr()];\n            while (peek().type === ',') { next(); args.push(expr()); }\n            expect(')');\n            return fn === 'min' ? Math.min(...args) : Math.max(...args);\n        }\n        throw new Error('Unexpected token');\n    }\n\n    const result = expr();\n    if (peek().type !== 'EOF') throw new Error('Unexpected token after expression');\n    return result;\n}\n```",
+ "usage": {
+  "prompt_tokens": 565,
+  "completion_tokens": 18837
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 281.5,
+ "when": "2026-12-28"
+}

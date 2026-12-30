@@ -1,0 +1,23 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "C1",
+ "attempt": 1,
+ "right": true,
+ "detail": {
+  "pass": 10,
+  "total": 10,
+  "first": ""
+ },
+ "finish": "end_turn",
+ "text": "Looking at the code, I can identify these bugs:\n\n1. **`busy.sort()` mutates the original array** — violates \"The list passed in must not be changed.\"\n2. **`.sort()` with no comparator** — sorts lexicographically, not numerically by start time.\n3. **No clamping to `[dayStart, dayEnd]`** — busy intervals \"may lie partly or fully outside the day.\"\n4. **No handling of overlapping intervals** — `cursor = end` can move the cursor *backward* if a later interval has an earlier end.\n5. **`>` instead of `>=` for `minLength`** — a slot of exactly `minLength` should be returned.\n6. **Zero-length slots returned when `minLength` is 0** — need an explicit positive-length guard.\n\n```js\nfunction freeSlots(busy, dayStart, dayEnd, minLength) {\n  const sorted = busy\n    .map(([s, e]) => [Math.max(s, dayStart), Math.min(e, dayEnd)])\n    .filter(([s, e]) => s < e)\n    .sort((a, b) => a[0] - b[0]);\n\n  const free = [];\n  let cursor = dayStart;\n\n  for (const [start, end] of sorted) {\n    if (start > cursor && start - cursor >= minLength) {\n      free.push([cursor, start]);\n    }\n    if (end > cursor) {\n      cursor = end;\n    }\n  }\n\n  if (dayEnd > cursor && dayEnd - cursor >= minLength) {\n    free.push([cursor, dayEnd]);\n  }\n\n  return free;\n}\n```",
+ "usage": {
+  "prompt_tokens": 597,
+  "completion_tokens": 8370
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 127.4,
+ "when": "2026-12-28"
+}

@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "I2",
+ "attempt": 2,
+ "right": true,
+ "detail": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "finish": "end_turn",
+ "text": "```json\n[\n  {\"start\": \"09:10\", \"minutes\": 15, \"task\": \"audit monthly data\"},\n  {\"start\": \"09:40\", \"minutes\": 25, \"task\": \"buy custom art\"},\n  {\"start\": \"10:20\", \"minutes\": 45, \"task\": \"call airport staff\"},\n  {\"start\": \"11:20\", \"minutes\": 75, \"task\": \"draft cost plan\"},\n  {\"start\": \"12:50\", \"minutes\": 55, \"task\": \"fix that door\"},\n  {\"start\": \"14:00\", \"minutes\": 65, \"task\": \"grab cold lunch\"}\n]\n```",
+ "usage": {
+  "prompt_tokens": 515,
+  "completion_tokens": 3529
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 52.7,
+ "when": "2026-12-28"
+}

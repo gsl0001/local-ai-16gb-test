@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "H2",
+ "attempt": 2,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "The text does not state how many cubic metres leaked from that pipe. It gives the total summer usage (412 m³, up 47 m³ from last year) and notes Raj thinks the pipe leaks, but Milo found the ground there dry in August. No specific leakage figure is provided.",
+   "q2": "28 pounds (12 keys cut minus 5 still held = 7 keys distributed, at 4 pounds each = 28 pounds)."
+  }
+ },
+ "finish": "end_turn",
+ "text": "{\"q1\": \"The text does not state how many cubic metres leaked from that pipe. It gives the total summer usage (412 m³, up 47 m³ from last year) and notes Raj thinks the pipe leaks, but Milo found the ground there dry in August. No specific leakage figure is provided.\", \"q2\": \"28 pounds (12 keys cut minus 5 still held = 7 keys distributed, at 4 pounds each = 28 pounds).\"}",
+ "usage": {
+  "prompt_tokens": 764,
+  "completion_tokens": 658
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 14.2,
+ "when": "2026-12-28"
+}

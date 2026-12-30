@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "H2",
+ "attempt": 1,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "The text does not state how many cubic metres leaked. The total summer usage was 47 cubic metres higher than last year (412 minus 365), but Raj only thinks the pipe leaks, and Milo found the ground there dry in August, so no specific leakage figure is given.",
+   "q2": "28 pounds (he had 12 keys cut and has 5 left, so 7 have been given out at 4 pounds each: 7 × 4 = 28)."
+  }
+ },
+ "finish": "end_turn",
+ "text": "```json\n{\"q1\": \"The text does not state how many cubic metres leaked. The total summer usage was 47 cubic metres higher than last year (412 minus 365), but Raj only thinks the pipe leaks, and Milo found the ground there dry in August, so no specific leakage figure is given.\", \"q2\": \"28 pounds (he had 12 keys cut and has 5 left, so 7 have been given out at 4 pounds each: 7 × 4 = 28).\"}\n```",
+ "usage": {
+  "prompt_tokens": 764,
+  "completion_tokens": 832
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 18.6,
+ "when": "2026-12-28"
+}

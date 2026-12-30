@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "H4",
+ "attempt": 1,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "The text does not state what time Noor left home on the bike day.",
+   "q2": "7:30 (she arrived 5 minutes early for her 8:30 start after a 55-minute walk, so she left at 8:25 minus 55 minutes = 7:30)."
+  }
+ },
+ "finish": "end_turn",
+ "text": "{\"q1\": \"The text does not state what time Noor left home on the bike day.\", \"q2\": \"7:30 (she arrived 5 minutes early for her 8:30 start after a 55-minute walk, so she left at 8:25 minus 55 minutes = 7:30).\"}",
+ "usage": {
+  "prompt_tokens": 689,
+  "completion_tokens": 1781
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 38.7,
+ "when": "2026-12-28"
+}

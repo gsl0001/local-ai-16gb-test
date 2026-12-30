@@ -1,0 +1,21 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "I4",
+ "attempt": 1,
+ "right": true,
+ "detail": [
+  true
+ ],
+ "finish": "end_turn",
+ "text": "| Product | Profit | Total | Tag |\n|---------|--------|-------|-----|\n| **Rug** | 45 | 270 | HIGH |\n| Lamp | 18 | 252 | HIGH |\n| Vase | 9 | 189 | MID |\n| Clock | 18 | 162 | mid |\n| Stool | 18 | 144 | mid |\n| Mirror | 18 | 90 | LOW |\n| Shelf | 18 | 54 | low |\n| SUM | 144 | 1161 | 7 |",
+ "usage": {
+  "prompt_tokens": 671,
+  "completion_tokens": 1511
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 19.5,
+ "when": "2026-12-28"
+}

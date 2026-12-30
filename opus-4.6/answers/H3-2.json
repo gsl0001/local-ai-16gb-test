@@ -1,0 +1,28 @@
+{
+ "model": "claude-opus-4-6",
+ "ranked": false,
+ "task": "H3",
+ "attempt": 2,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "5,099 euros (5,337 minus 149 for the bench minus 89 for the rain cover)",
+   "q2": "The text does not say. The only range test described uses 60 kilos of sand in the box; no figures are given for an empty box."
+  }
+ },
+ "finish": "end_turn",
+ "text": "```json\n{\"q1\": \"5,099 euros (5,337 minus 149 for the bench minus 89 for the rain cover)\", \"q2\": \"The text does not say. The only range test described uses 60 kilos of sand in the box; no figures are given for an empty box.\"}\n```",
+ "usage": {
+  "prompt_tokens": 708,
+  "completion_tokens": 298
+ },
+ "system": [
+  "You are a Claude agent, built on Anthropic's Claude Agent SDK."
+ ],
+ "seconds": 7.4,
+ "when": "2026-12-28"
+}

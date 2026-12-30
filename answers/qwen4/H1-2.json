@@ -1,0 +1,42 @@
+{
+ "model": "qwen4",
+ "task": "H1",
+ "attempt": 2,
+ "right": true,
+ "detail": {
+  "checks": [
+   true,
+   true
+  ],
+  "said": {
+   "q1": "Nine months. Signe worked fourteen months, which was five months longer than her father Henrik, so 14 − 5 = 9 months.",
+   "q2": "The text does not say. It only states that the rebuild ran eleven weeks late — that is a delay against a schedule, not the total length of the rebuild, and no planned duration is given anywhere above. So the number of weeks cannot be determined from the passage."
+  }
+ },
+ "finish": "stop",
+ "text": "{\"q1\": \"Nine months. Signe worked fourteen months, which was five months longer than her father Henrik, so 14 − 5 = 9 months.\", \"q2\": \"The text does not say. It only states that the rebuild ran eleven weeks late — that is a delay against a schedule, not the total length of the rebuild, and no planned duration is given anywhere above. So the number of weeks cannot be determined from the passage.\"}",
+ "thinking": "q1: Signe worked fourteen months, five months longer than her father. So father worked 14 - 5 = 9 months.\n\nq2: The rebuild \"ran eleven weeks late\" — we don't know the planned duration. The text doesn't say how long the rebuild took. So q2 is unanswerable from the text. Note the \"eleven weeks\" refers to delay, not duration.\n\nSo answer q2: cannot be determined / not stated.",
+ "usage": {
+  "completion_tokens": 198,
+  "prompt_tokens": 340,
+  "total_tokens": 538,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "timings": {
+  "cache_n": 0,
+  "prompt_n": 340,
+  "prompt_ms": 462.898,
+  "prompt_per_token_ms": 1.361464705882353,
+  "prompt_per_second": 734.5030654701467,
+  "predicted_n": 198,
+  "predicted_ms": 3049.177,
+  "predicted_per_token_ms": 15.478055837563453,
+  "predicted_per_second": 64.60759739431327
+ },
+ "seconds": 3.5,
+ "card_before": 307,
+ "card_peak": 11821,
+ "when": "2026-12-29"
+}
